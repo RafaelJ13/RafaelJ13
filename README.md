@@ -1,13 +1,13 @@
 # Olá, sou o Rafael Januário 👋
 
-**Software Developer @ [Shopkit](https://shopkit.pt)** · Castelo Branco, Portugal
+**Software Developer** · Castelo Branco, Portugal
 
-Construo e mantenho uma plataforma de e-commerce em produção: backend em PHP (Laravel e CodeIgniter), integrações com ERPs e faturação por webhooks, feeds de produtos e contribuições mobile nativas em Kotlin e Swift.
+Trabalho em desenvolvimento web e mobile, com foco em backend, integrações entre sistemas e qualidade de software.
 
 ## 🧭 O que faço
 
-- 🔌 **Integrações e APIs** — webhooks Sage/Moloni, consistência de dados, tratamento de erros e idempotência
-- 🛒 **E-commerce em produção** — manutenção e evolução de lojas, feeds Google Merchant Center, testes web/Android/iOS antes de produção
+- 🔌 **Integrações e APIs** — webhooks, consistência de dados, tratamento de erros e idempotência
+- 🛒 **E-commerce** — manutenção e evolução de lojas online e feeds de produtos
 - 📱 **Mobile nativo** — Kotlin (Android) e Swift (iOS)
 - 🧪 **Qualidade** — formação dedicada em testes de software; a aprofundar testes automatizados, CI/CD e Docker
 
@@ -47,5 +47,3 @@ Construo e mantenho uma plataforma de e-commerce em produção: backend em PHP (
 
 - 🌐 [rafaelj13.pt](https://rafaelj13.pt)
 - 💼 [LinkedIn](https://www.linkedin.com/in/rafael-januário-a145bb347)
-
-> Aberto a oportunidades junior de backend/full-stack, remotas ou em Portugal.
